@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "runtime_btn", "runtime_btn.vbproj", "{78F2B4A1-D495-4E37-84B6-00CB010ED15D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{78F2B4A1-D495-4E37-84B6-00CB010ED15D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78F2B4A1-D495-4E37-84B6-00CB010ED15D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78F2B4A1-D495-4E37-84B6-00CB010ED15D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78F2B4A1-D495-4E37-84B6-00CB010ED15D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C5A6697-F634-4E8C-9126-01F757CAEEFA}
+	EndGlobalSection
+EndGlobal

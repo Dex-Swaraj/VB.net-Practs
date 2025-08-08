@@ -1,0 +1,310 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Label13.Text" xml:space="preserve">
+    <value>Punjab  National  Bank  operates  as a commercial bank. 
+It operates through the following segments : Treasury, 
+Retail Banking,financial services
+
+The Treasury segment includes the entire 
+investment portfolio and trading in foreign
+exchange and derivative contracts. 
+the company was founded by Punjab Keshari
+Lala Lajpat Rai on April 12, 1895</value>
+  </data>
+  <data name="Label11.Text" xml:space="preserve">
+    <value>Canara Bank engages in the provision of commercial 
+banking and financial service.
+It operates through following segments: 
+Treasury Operations, 
+Retail Banking Operations, 
+Wholesale Banking Operations, 
+
+The company was founded by Ammembal Subba Rao Pai 
+on July 1,1906.headquartered in Bangalore, India.</value>
+  </data>
+  <data name="Label9.Text" xml:space="preserve">
+    <value>ICICI Bank Ltd. engages in the provision of banking and 
+financial services,which includes retail ,corporate banki-
+ng, and treasury operations. 
+It operates through  the following segments: 
+Retail Banking,  Wholesale Banking, 
+Treasury, Life Insurance, 
+The company was founded on January 5, 1994 
+and is headquartered in Mumbai, India.</value>
+  </data>
+  <data name="Label7.Text" xml:space="preserve">
+    <value>State Bank of India (SbI) provides a range of products to 
+personal,  commercial  enterprises, public bodies and fin
+institutional customer.Its geographical segments include
+Domestic Operations and Foreign Operations. which  inc
+ludes the operations of all the Non-Banking Subsidiaries,
+Joint Ventures other than SBI Life Insurance Co.Ltd. and 
+SBI General Insurance Co. Ltd. 
+</value>
+  </data>
+  <data name="Label4.Text" xml:space="preserve">
+    <value>Axis Bank Ltd. engages in the provision of financial solu
+tions to retail,small and medium enterprises,corporate
+and government businesses. 
+It operates through the following segments :  Treasury,
+Retail Banking, Corporate Banking.
+The company was founded on December 3,
+1993 and is headquartered in Mumbai, India.</value>
+  </data>
+  <metadata name="ToolTip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="Label2.ToolTip" xml:space="preserve">
+    <value>MARKET CAP :                   Market capitalization, or market cap, is a financial metric that represents the total value of a company's outstanding shares of stock. It is calculated by multiplying the
+                                          current market price of one share by the total number of outstanding shares. In short, it provides an estimate of a company's overall value in the stock market.
+NO OF.SHARES:                In the stock market, the number of shares refers to the total amount of outstanding shares of a particular stock that is currently available to be traded in the market
+PROFIT GROWTH:             Profit growth refers to the percentage increase in a company's profits over a period of time, typically year over year. It is an important metric used by investors to '
+                                          evaluate a company's financial performance and potential for future growth
+DEBT TO EQUITY RATIO: The Debt/Equity ratio is a financial metric that is used to measure a company's leverage. It compares the amount of debt a company has with the amount of equity.
+                                          The ratio is calculated by dividing a company's total debt by its total equity. The ratio provides investors with an idea of how much debt a company is using to finance 
+                                          its operations and growth compared to how much equity it has.
+PROMETER HOLDING:      Promoter holding refers to the percentage of shares held by the promoters or owners of a company.
+</value>
+  </data>
+  <data name="Label3.Text" xml:space="preserve">
+    <value>Housing Development Finance Corp. Ltd. engage in the 
+sector of housing financing.firm's offering include loans 
+for purchase,construction of the residential units, lands,
+non-residential prem-ise  loans :  GeneralInsurance,Life 
+Insurance,  and Others.
+
+The company was founded by Hasmukh Parekh 
+Ocober 17, 1977 </value>
+  </data>
+  <metadata name="ToolTip2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>133, 17</value>
+  </metadata>
+  <metadata name="ToolTip3.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>249, 17</value>
+  </metadata>
+  <metadata name="ToolTip4.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>365, 17</value>
+  </metadata>
+  <metadata name="ToolTip5.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>481, 17</value>
+  </metadata>
+  <metadata name="ToolTip6.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>597, 17</value>
+  </metadata>
+  <metadata name="Timer1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>713, 17</value>
+  </metadata>
+  <metadata name="MenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>816, 17</value>
+  </metadata>
+  <metadata name="ContextMenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 60</value>
+  </metadata>
+  <metadata name="ToolTip2.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>133, 17</value>
+  </metadata>
+  <data name="Label5.ToolTip" xml:space="preserve">
+    <value>MARKET CAP :                   Market capitalization, or market cap, is a financial metric that represents the total value of a company's outstanding shares of stock. It is calculated by multiplying the
+                                          current market price of one share by the total number of outstanding shares. In short, it provides an estimate of a company's overall value in the stock market.
+NO OF.SHARES:                In the stock market, the number of shares refers to the total amount of outstanding shares of a particular stock that is currently available to be traded in the market
+PROFIT GROWTH:             Profit growth refers to the percentage increase in a company's profits over a period of time, typically year over year. It is an important metric used by investors to '
+                                          evaluate a company's financial performance and potential for future growth
+DEBT TO EQUITY RATIO: The Debt/Equity ratio is a financial metric that is used to measure a company's leverage. It compares the amount of debt a company has with the amount of equity.
+                                          The ratio is calculated by dividing a company's total debt by its total equity. The ratio provides investors with an idea of how much debt a company is using to finance 
+                                          its operations and growth compared to how much equity it has.
+PROMETER HOLDING:      Promoter holding refers to the percentage of shares held by the promoters or owners of a company.
+</value>
+  </data>
+  <metadata name="ToolTip3.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>249, 17</value>
+  </metadata>
+  <data name="Label6.ToolTip" xml:space="preserve">
+    <value>MARKET CAP :                   Market capitalization, or market cap, is a financial metric that represents the total value of a company's outstanding shares of stock. It is calculated by multiplying the
+                                          current market price of one share by the total number of outstanding shares. In short, it provides an estimate of a company's overall value in the stock market.
+NO OF.SHARES:                In the stock market, the number of shares refers to the total amount of outstanding shares of a particular stock that is currently available to be traded in the market
+PROFIT GROWTH:             Profit growth refers to the percentage increase in a company's profits over a period of time, typically year over year. It is an important metric used by investors to '
+                                          evaluate a company's financial performance and potential for future growth
+DEBT TO EQUITY RATIO: The Debt/Equity ratio is a financial metric that is used to measure a company's leverage. It compares the amount of debt a company has with the amount of equity.
+                                          The ratio is calculated by dividing a company's total debt by its total equity. The ratio provides investors with an idea of how much debt a company is using to finance 
+                                          its operations and growth compared to how much equity it has.
+PROMETER HOLDING:      Promoter holding refers to the percentage of shares held by the promoters or owners of a company.
+</value>
+  </data>
+  <metadata name="ToolTip4.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>365, 17</value>
+  </metadata>
+  <data name="Label8.ToolTip" xml:space="preserve">
+    <value>MARKET CAP :                   Market capitalization, or market cap, is a financial metric that represents the total value of a company's outstanding shares of stock. It is calculated by multiplying the
+                                          current market price of one share by the total number of outstanding shares. In short, it provides an estimate of a company's overall value in the stock market.
+NO OF.SHARES:                In the stock market, the number of shares refers to the total amount of outstanding shares of a particular stock that is currently available to be traded in the market
+PROFIT GROWTH:             Profit growth refers to the percentage increase in a company's profits over a period of time, typically year over year. It is an important metric used by investors to '
+                                          evaluate a company's financial performance and potential for future growth
+DEBT TO EQUITY RATIO: The Debt/Equity ratio is a financial metric that is used to measure a company's leverage. It compares the amount of debt a company has with the amount of equity.
+                                          The ratio is calculated by dividing a company's total debt by its total equity. The ratio provides investors with an idea of how much debt a company is using to finance 
+                                          its operations and growth compared to how much equity it has.
+PROMETER HOLDING:      Promoter holding refers to the percentage of shares held by the promoters or owners of a company.
+</value>
+  </data>
+  <data name="PictureBox5.ToolTip" xml:space="preserve">
+    <value>MARKET CAP :                   Market capitalization, or market cap, is a financial metric that represents the total value of a company's outstanding shares of stock. It is calculated by multiplying the
+                                          current market price of one share by the total number of outstanding shares. In short, it provides an estimate of a company's overall value in the stock market.
+NO OF.SHARES:                In the stock market, the number of shares refers to the total amount of outstanding shares of a particular stock that is currently available to be traded in the market
+PROFIT GROWTH:             Profit growth refers to the percentage increase in a company's profits over a period of time, typically year over year. It is an important metric used by investors to '
+                                          evaluate a company's financial performance and potential for future growth
+DEBT TO EQUITY RATIO: The Debt/Equity ratio is a financial metric that is used to measure a company's leverage. It compares the amount of debt a company has with the amount of equity.
+                                          The ratio is calculated by dividing a company's total debt by its total equity. The ratio provides investors with an idea of how much debt a company is using to finance 
+                                          its operations and growth compared to how much equity it has.
+PROMETER HOLDING:      Promoter holding refers to the percentage of shares held by the promoters or owners of a company.
+</value>
+  </data>
+  <metadata name="ToolTip5.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>481, 17</value>
+  </metadata>
+  <data name="Label10.ToolTip" xml:space="preserve">
+    <value>MARKET CAP :                   Market capitalization, or market cap, is a financial metric that represents the total value of a company's outstanding shares of stock. It is calculated by multiplying the
+                                          current market price of one share by the total number of outstanding shares. In short, it provides an estimate of a company's overall value in the stock market.
+NO OF.SHARES:                In the stock market, the number of shares refers to the total amount of outstanding shares of a particular stock that is currently available to be traded in the market
+PROFIT GROWTH:             Profit growth refers to the percentage increase in a company's profits over a period of time, typically year over year. It is an important metric used by investors to '
+                                          evaluate a company's financial performance and potential for future growth
+DEBT TO EQUITY RATIO: The Debt/Equity ratio is a financial metric that is used to measure a company's leverage. It compares the amount of debt a company has with the amount of equity.
+                                          The ratio is calculated by dividing a company's total debt by its total equity. The ratio provides investors with an idea of how much debt a company is using to finance 
+                                          its operations and growth compared to how much equity it has.
+PROMETER HOLDING:      Promoter holding refers to the percentage of shares held by the promoters or owners of a company.
+</value>
+  </data>
+  <metadata name="ToolTip6.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>597, 17</value>
+  </metadata>
+  <data name="Label12.ToolTip" xml:space="preserve">
+    <value>MARKET CAP :                   Market capitalization, or market cap, is a financial metric that represents the total value of a company's outstanding shares of stock. It is calculated by multiplying the
+                                          current market price of one share by the total number of outstanding shares. In short, it provides an estimate of a company's overall value in the stock market.
+NO OF.SHARES:                In the stock market, the number of shares refers to the total amount of outstanding shares of a particular stock that is currently available to be traded in the market
+PROFIT GROWTH:             Profit growth refers to the percentage increase in a company's profits over a period of time, typically year over year. It is an important metric used by investors to '
+                                          evaluate a company's financial performance and potential for future growth
+DEBT TO EQUITY RATIO: The Debt/Equity ratio is a financial metric that is used to measure a company's leverage. It compares the amount of debt a company has with the amount of equity.
+                                          The ratio is calculated by dividing a company's total debt by its total equity. The ratio provides investors with an idea of how much debt a company is using to finance 
+                                          its operations and growth compared to how much equity it has.
+PROMETER HOLDING:      Promoter holding refers to the percentage of shares held by the promoters or owners of a company.
+</value>
+  </data>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>83</value>
+  </metadata>
+</root>
